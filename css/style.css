@@ -275,6 +275,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .clip .cap { padding: 14px 18px; }
 .clip .cap b { display: block; font: 600 15px var(--font-head); text-transform: uppercase; }
 .clip .cap span { font-size: 13.5px; color: var(--muted); }
+.clip .cap .yt-link { display: table; margin-top: 10px; font: 600 13px var(--font-mono); color: var(--accent); }
+.clip .cap .yt-link span { font-size: inherit; color: inherit; }
+.clip .cap .yt-link:hover { text-decoration: underline; }
 .clip .cap .wip, .video .cap .wip, .wip { font: 500 11px var(--font-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); border: 1px solid currentColor; padding: 2px 6px; border-radius: 2px; margin-left: 8px; vertical-align: middle; }
 
 .biomes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-bottom: 18px; }
